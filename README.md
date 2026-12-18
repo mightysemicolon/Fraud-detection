@@ -65,3 +65,8 @@ A random score has PR AUC about 0.0807 on this test set, because 8.07 percent of
 ## References
 
 * Kingma and Welling, Auto-Encoding Variational Bayes
+
+## Authorship
+
+All code in this repository was written by me, Mahan Keramati, without
+the help of AI tools.
